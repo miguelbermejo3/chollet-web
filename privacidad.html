@@ -27,7 +27,6 @@ Email de contacto: <a href="mailto:miguelbermejo1@gmail.com">miguelbermejo1@gmai
 <li><strong>Contraseña</strong>: se guarda <strong>cifrada</strong> (con un algoritmo de hash). Nadie, ni siquiera nosotros, puede ver tu contraseña.</li>
 <li><strong>Productos guardados</strong>: los enlaces de las prendas que guardas, su tienda, el nombre y las fotos del producto que leemos de la tienda, el historial de precios, el precio objetivo que indiques y si lo marcas como favorito.</li>
 <li><strong>Nombre y país</strong>, solo si los indicas (la app no los pide): el país sirve para mostrarte tiendas y precios de tu país.</li>
-<li><strong>Búsquedas por foto</strong>: si buscas una prenda con una foto, guardamos la foto y los resultados de la búsqueda.</li>
 <li><strong>Registros técnicos del servidor</strong>: de cada petición a la app, el identificador interno de tu cuenta (no tu email), el tipo de petición, la ruta, el resultado y la fecha. No incluyen tu contraseña, tus tokens de sesión ni el contenido de lo que envías. Sirven para la seguridad y el buen funcionamiento del servicio.</li>
 <li><strong>Dirección IP</strong>: se usa para limitar intentos abusivos (por ejemplo, muchos registros o inicios de sesión seguidos) y no se guarda en la base de datos.</li>
 <li><strong>Identificador del dispositivo</strong> para notificaciones push, cuando estén disponibles y si las activas.</li>
@@ -44,15 +43,13 @@ Email de contacto: <a href="mailto:miguelbermejo1@gmail.com">miguelbermejo1@gmai
 <p>No vendemos tus datos ni los usamos para publicidad personalizada. No tomamos decisiones automatizadas con efectos jurídicos sobre ti.</p>
 
 <h2 id="conservacion">4. Cuánto tiempo los guardamos</h2>
-<p>Mientras tengas la cuenta activa. Si eliminas tu cuenta desde la app, borramos en ese momento tu cuenta, tus productos guardados, tus búsquedas por foto con sus fotos y tus sesiones. Si nos pides el borrado por email, lo hacemos como máximo en un mes. Los registros técnicos del servidor, que contienen el identificador interno de tu cuenta pero no tu email, se guardan en Render y se borran a los 7 días. Más detalles en <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>.</p>
+<p>Mientras tengas la cuenta activa. Si eliminas tu cuenta desde la app, borramos en ese momento tu cuenta, tus productos guardados y tus sesiones. Si nos pides el borrado por email, lo hacemos como máximo en un mes. Los registros técnicos del servidor, que contienen el identificador interno de tu cuenta pero no tu email, se guardan en Render y se borran a los 7 días. Más detalles en <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>.</p>
 
 <h2>5. Con quién los compartimos</h2>
 <p>No cedemos tus datos a terceros. Para que el servicio funcione usamos proveedores que tratan datos por cuenta nuestra (encargados del tratamiento):</p>
 <ul>
 <li><strong>Render</strong> (Render Services, Inc.): alojamiento de la API (centro de datos en Fráncfort, UE), con sus registros técnicos, y Render Key Value (Redis), que guarda la cola de tareas del servidor, como las comprobaciones de precio pendientes.</li>
-<li><strong>MongoDB Atlas</strong> (MongoDB, Inc.): base de datos.</li>
-<li><strong>Cloudflare R2</strong> (Cloudflare, Inc.): almacenamiento de las fotos de las búsquedas por foto.</li>
-<li><strong>SerpApi</strong> (SerpApi, LLC): recibe la foto de una búsqueda por foto para buscar prendas parecidas con Google Lens.</li>
+<li><strong>MongoDB Atlas</strong> (MongoDB, Inc.): base de datos (centro de datos de AWS en París, UE).</li>
 <li><strong>Zyte</strong> (Zyte Group Limited): descarga las páginas de las tiendas para leer el precio. Solo recibe el enlace del producto, no tus datos.</li>
 <li><strong>Google Firebase</strong> (Google Ireland Ltd.): envío de notificaciones push, cuando estén disponibles.</li>
 </ul>
