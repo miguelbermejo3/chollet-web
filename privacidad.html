@@ -12,7 +12,7 @@
 <nav><a href="index.html#como-funciona">Cómo funciona</a><a href="index.html#contacto">Contacto</a></nav></div></header>
 <main class="legal"><div class="wrap">
 <h1>Política de privacidad</h1>
-<p class="updated">Última actualización: 25 de diciembre de 2026</p>
+<p class="updated">Última actualización: 26 de diciembre de 2026</p>
 
 <p>En esta página te explicamos qué datos personales trata la aplicación Chollet y esta web, para qué y qué derechos tienes, de acuerdo con el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).</p>
 
@@ -29,21 +29,23 @@ Email de contacto: <a href="mailto:miguelbermejo1@gmail.com">miguelbermejo1@gmai
 <li><strong>Nombre y país</strong>, solo si los indicas (la app no los pide): el país sirve para mostrarte tiendas y precios de tu país.</li>
 <li><strong>Registros técnicos del servidor</strong>: de cada petición a la app, el identificador interno de tu cuenta (no tu email), el tipo de petición, la ruta, el resultado y la fecha. No incluyen tu contraseña, tus tokens de sesión ni el contenido de lo que envías. Sirven para la seguridad y el buen funcionamiento del servicio.</li>
 <li><strong>Dirección IP</strong>: se usa para limitar intentos abusivos (por ejemplo, muchos registros o inicios de sesión seguidos) y no se guarda en la base de datos.</li>
-<li><strong>Identificador del dispositivo</strong> para notificaciones push, cuando estén disponibles y si las activas.</li>
+<li><strong>Identificador de instalación</strong>, solo si activas los avisos de bajada de precio en el móvil: un código que Google Firebase asigna a la app en ese móvil y que sirve para enviarle los avisos. No es tu número de teléfono ni un identificador publicitario. Guardamos también la fecha en que la app lo renovó por última vez.</li>
 </ul>
 <p>No pedimos datos de pago ni tu ubicación precisa. No tratamos categorías especiales de datos.</p>
 
 <h2>3. Para qué los usamos y base legal</h2>
 <table>
 <tr><th>Finalidad</th><th>Base legal</th></tr>
-<tr><td>Crear y gestionar tu cuenta, guardar tus prendas y avisarte de bajadas de precio</td><td>Ejecución del contrato (condiciones de uso de la app) – art. 6.1.b RGPD</td></tr>
+<tr><td>Crear y gestionar tu cuenta, guardar tus prendas y comprobar sus precios</td><td>Ejecución del contrato (condiciones de uso de la app) – art. 6.1.b RGPD</td></tr>
+<tr><td>Enviarte avisos de bajada de precio al móvil</td><td>Tu consentimiento – art. 6.1.a RGPD. Lo das al activarlos y puedes retirarlo cuando quieras en Ajustes</td></tr>
 <tr><td>Seguridad del servicio, prevención de abusos y fraude</td><td>Interés legítimo – art. 6.1.f RGPD</td></tr>
 <tr><td>Responder a tus consultas por email</td><td>Tu consentimiento / interés legítimo</td></tr>
 </table>
 <p>No vendemos tus datos ni los usamos para publicidad personalizada. No tomamos decisiones automatizadas con efectos jurídicos sobre ti.</p>
 
 <h2 id="conservacion">4. Cuánto tiempo los guardamos</h2>
-<p>Mientras tengas la cuenta activa. Si eliminas tu cuenta desde la app, borramos en ese momento tu cuenta, tus productos guardados y tus sesiones. Si nos pides el borrado por email, lo hacemos como máximo en un mes. Los registros técnicos del servidor, que contienen el identificador interno de tu cuenta pero no tu email, se guardan en Render y se borran a los 7 días. Más detalles en <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>.</p>
+<p>Mientras tengas la cuenta activa. Si eliminas tu cuenta desde la app, borramos en ese momento tu cuenta, tus productos guardados, tus sesiones y los identificadores de tus móviles. Si nos pides el borrado por email, lo hacemos como máximo en un mes. Los registros técnicos del servidor, que contienen el identificador interno de tu cuenta pero no tu email, se guardan en Render y se borran a los 7 días. Más detalles en <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>.</p>
+<p>El identificador de instalación se borra de nuestra base de datos cuando desactivas los avisos, cierras sesión o eliminas la cuenta, y cuando Firebase nos dice que ya no es válido. Google conserva el suyo mientras la app siga usándose en el móvil: según su documentación, puede borrarlo tras 270 días sin actividad, y una vez borrado lo elimina de sus sistemas y copias de seguridad en un máximo de 180 días.</p>
 
 <h2>5. Con quién los compartimos</h2>
 <p>No cedemos tus datos a terceros. Para que el servicio funcione usamos proveedores que tratan datos por cuenta nuestra (encargados del tratamiento):</p>
@@ -51,7 +53,7 @@ Email de contacto: <a href="mailto:miguelbermejo1@gmail.com">miguelbermejo1@gmai
 <li><strong>Render</strong> (Render Services, Inc.): alojamiento de la API (centro de datos en Fráncfort, UE), con sus registros técnicos, y Render Key Value (Redis), que guarda la cola de tareas del servidor, como las comprobaciones de precio pendientes.</li>
 <li><strong>MongoDB Atlas</strong> (MongoDB, Inc.): base de datos (centro de datos de AWS en París, UE).</li>
 <li><strong>Zyte</strong> (Zyte Group Limited): descarga las páginas de las tiendas para leer el precio. Solo recibe el enlace del producto, no tus datos.</li>
-<li><strong>Google Firebase</strong> (Google Ireland Ltd.): envío de notificaciones push, cuando estén disponibles.</li>
+<li><strong>Google Firebase</strong> (Google Ireland Ltd.), solo si activas los avisos: su servicio Firebase Cloud Messaging los entrega en tu móvil. Recibe el identificador de instalación y el texto del aviso (el nombre de la prenda y su precio), pero no tu email ni tu nombre. La app también le envía datos técnicos, como el modelo y la marca del móvil, la versión de Android y las versiones de la app y de Firebase; según Google, estos datos no se vinculan a ti ni a un identificador del dispositivo. No usamos Google Analytics ni otros servicios de Firebase. Google puede tratar estos datos en cualquier país en el que tenga instalaciones. Más información en <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacidad y seguridad en Firebase</a>.</li>
 </ul>
 <p>Algunos de estos proveedores pertenecen a empresas con sede en Estados Unidos. En esos casos, las transferencias internacionales se amparan en el Marco de Privacidad de Datos UE-EE. UU. y/o en las cláusulas contractuales tipo aprobadas por la Comisión Europea.</p>
 
